@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Inicio</title>
+
+    <link rel="stylesheet" href="../styles/style.css">
+
+    <!-- Tipografías -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+
+        <nav class="navbar">
+
+            <!-- LOGO -->
+            <div class="logo">
+                
+            </div>
+
+            <!-- MENÚ -->
+            <ul class="menu">
+
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="bitacora.html">Bitácora</a></li>
+                <li><a href="anatomia.html">Anatomia del descanso</a></li>
+                <li><a href="galeria.html">Galería</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+                <li>
+                <a href="#" id="abrirModal">
+                    Descargar Libro
+                </a>
+</li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+
+        <div class="hero-contenido">
+
+            <span class="subtitulo">
+                Proyecto Editorial
+            </span>
+
+            <h1>
+                Descansar<br>
+                para actuar
+            </h1>
+
+            <p>
+                Analisis y reflexiones sobre el trabajo del actor en la epoca burnout
+            </p>
+
+            <a href="bitacora.html" class="boton">
+                Leer bitácora
+            </a>
+
+        </div>
+
+        <!-- FOTO -->
+        <div class="hero-imagen">
+
+            <img src="../images/imagenincial.jpg" alt="Autor">
+
+        </div>
+
+    </section>
+
+    <!-- APOYOS -->
+
+        <section class="apoyos">
+
+            <span class="detalle">
+                PROYECTO REALIZADO CON APOYO DE
+            </span>
+
+            <div class="logos-apoyo">
+
+                <img src="../images/logofondo.png" alt="Logo Cultura" class="logo-cultura">
+
+                <img src="../images/pecda_remove.png" alt="Logo PECDA" class="logo-pecda">
+
+            </div>
+
+        </section>
+
+    <!-- INTRODUCCIÓN -->
+    <section class="introduccion">
+
+        <div class="intro-texto">
+
+            <span class="detalle">
+                SOBRE EL PROYECTO
+            </span>
+
+            <h2>
+                Una narrativa construida
+                desde la experiencia humana.
+            </h2>
+
+            <p>
+                Cuando hablamos del burnout es común que llegue a nuestra mente la imagen de un oficinista estresado a punto de estallar, pero 
+                ¿Qué pasa cuando llevamos ese término al terreno escénico, específicamente a la parte actoral? 
+                ¿Qué pasa con la persona que se desenvuelve sobre el escenario cuando está quemada? 
+                Responder estas preguntas es precisamente el objetivo del presente texto, en el que a través de seis bitácoras personales semanales, 
+                un análisis post mortem de las mismas y un ensayo final, 
+                se desmenuzarán los síntomas, causas y consecuencias de un individuo fatigado respecto a su quehacer escénico.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- FRASE -->
+    <section class="frase">
+
+        <blockquote>
+            “El descanso no es una pausa del proceso. Es parte de tu tecnica actoral”
+        </blockquote>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>
+            © 2026 Proyecto Editorial
+        </p>
+
+    </footer>
+
+
+    <!-- MODAL DESCARGA PDF -->
+
+<div class="modal-pdf" id="modalPDF">
+
+    <div class="contenido-modal">
+
+        <h2>
+            Descargar libro
+        </h2>
+
+        <p>
+            ¿Deseas descargar el libro completo en formato PDF?
+        </p>
+
+        <div class="botones-modal">
+
+            <button id="cerrarModal">
+                Cancelar
+            </button>
+
+            <a href="pdf/libro.pdf" download class="descargar-btn">
+                Descargar
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- SCRIPT -->
+
+<script>
+
+    const modal = document.getElementById("modalPDF");
+
+    const abrir = document.getElementById("abrirModal");
+
+    const cerrar = document.getElementById("cerrarModal");
+
+    abrir.addEventListener("click", () => {
+
+        modal.classList.add("mostrar");
+
+    });
+
+    cerrar.addEventListener("click", () => {
+
+        modal.classList.remove("mostrar");
+
+    });
+
+    window.addEventListener("click", (e) => {
+
+        if(e.target === modal){
+
+            modal.classList.remove("mostrar");
+
+        }
+
+    });
+
+</script>
+
+</body>
+</html>

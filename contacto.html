@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contacto</title>
+
+    <link rel="stylesheet" href="../styles/style.css">
+    <!-- Tipografías -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+
+        <nav class="navbar">
+
+            <div class="logo">
+               
+            </div>
+
+            <ul class="menu">
+
+                <li><a href="home.html">Inicio</a></li>
+                <li><a href="bitacora1.html">Bitácora</a></li>
+                 <li><a href="anatomia.html">Anatomia del descanso</a></li>
+                <li><a href="galeria.html">Galería</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+                <a href="#" id="abrirModal">
+                    Descargar Libro
+                </a>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <!-- HERO -->
+    <section class="contacto-hero">
+
+        <span class="detalle">
+            INFORMACIÓN Y CONTACTO
+        </span>
+
+        <h1>
+            Contacto
+        </h1>
+
+        <p>
+            Para información relacionada con el proyecto editorial.
+        </p>
+
+    </section>
+
+    <!-- CONTACTOS -->
+    <section class="contenedor-contactos">
+
+        <!-- CONTACTO 1 -->
+        <div class="tarjeta-contacto">
+
+            <span class="categoria">
+                Proyecto Editorial
+            </span>
+
+            <h2>
+                Autor del proyecto
+            </h2>
+
+            <p>
+
+                Información sobre el contenido, colaboraciones o dudas relacionadas con la obra.
+            </p>
+
+            <a href="https://www.instagram.com/donaldodhhn?igsh=MTc4ZGswZmlhNzYz">
+                Donaldo Duarte<br>
+                Ver contacto →
+            </a>
+
+        </div>
+
+        <!-- CONTACTO 2 -->
+        <div class="tarjeta-contacto">
+
+            <span class="categoria">
+                Libro Digital
+            </span>
+
+            <h2>
+                Diseño de linea grafica y editorial.
+            </h2>
+
+            <p>
+            Mas información:
+            </p>
+
+            <a href="https://www.instagram.com/puri_mendez?igsh=MTJxMjRtaHVsNDhjbg==" target="_blank">
+                Purificacion Mendez <br>
+                Ver contacto →
+            </a>
+
+        </div>
+
+        <!-- CONTACTO 3 -->
+        <div class="tarjeta-contacto">
+
+            <span class="categoria">
+                Desarrollo Web
+            </span>
+
+            <h2>
+            Digitalizacion y desarrollo web del contenido editorial.
+            </h2>
+
+            <p>
+                Mas información:
+            </p>
+
+            <a href="https://www.instagram.com/estebj21?igsh=ajZ2dDJycWEyMThl" target="_blank">
+                Estefania Villanueva <br>
+                Ver contacto →
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>
+            © 2026 Proyecto Editorial
+        </p>
+
+    </footer>
+
+    <!-- MODAL DESCARGA PDF -->
+
+<div class="modal-pdf" id="modalPDF">
+
+    <div class="contenido-modal">
+
+        <h2>
+            Descargar libro
+        </h2>
+
+        <p>
+            ¿Deseas descargar el libro completo en formato PDF?
+        </p>
+
+        <div class="botones-modal">
+
+            <button id="cerrarModal">
+                Cancelar
+            </button>
+
+            <a href="pdf/libro.pdf" download class="descargar-btn">
+                Descargar
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- SCRIPT -->
+
+<script>
+
+    const modal = document.getElementById("modalPDF");
+
+    const abrir = document.getElementById("abrirModal");
+
+    const cerrar = document.getElementById("cerrarModal");
+
+    abrir.addEventListener("click", () => {
+
+        modal.classList.add("mostrar");
+
+    });
+
+    cerrar.addEventListener("click", () => {
+
+        modal.classList.remove("mostrar");
+
+    });
+
+    window.addEventListener("click", (e) => {
+
+        if(e.target === modal){
+
+            modal.classList.remove("mostrar");
+
+        }
+
+    });
+
+</script>
+
+</body>
+</html>

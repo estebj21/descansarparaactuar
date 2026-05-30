@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Galería</title>
+
+    <link rel="stylesheet" href="../styles/style.css">
+
+    <!-- Tipografías -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+
+        <nav class="navbar">
+
+            <div class="logo">
+             
+            </div>
+
+            <ul class="menu">
+
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="bitacora1.html">Bitácora</a></li>
+                 <li><a href="anatomia.html">Anatomia del descanso</a></li>
+                <li><a href="galeria.html">Galería</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+                <a href="#" id="abrirModal">
+                    Descargar Libro
+                </a>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <!-- HERO -->
+    <section class="galeria-hero">
+
+        <span class="detalle">
+            ARCHIVO VISUAL
+        </span>
+
+        <h1>
+            Galería
+        </h1>
+
+        <p>
+            Registro visual de la obra teatral.
+        </p>
+
+    </section>
+
+    <!-- BLOQUE FOTÓGRAFO 1 -->
+    <section class="bloque-galeria">
+
+        <div class="credito">
+
+            <h2>
+                Fotografías por "@yerany_photography"
+            </h2>
+
+            <a href="https://www.instagram.com/yerany_photography?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank">
+                Ver Instagram: →
+            </a>
+
+        </div>
+
+        <div class="grid-galeria">
+
+            <img src="../images/obrateatro2.jpg" alt="">
+            <img src="../images/obrateatro4.jpg" alt="">
+            <img src="../images/obrateatro5.jpg" alt="">
+            <img src="../images/obrateatro8.jpg" alt="">
+            <img src="../images/obrateatro9.jpg" alt="">
+
+        </div>
+
+    </section>
+
+    <!-- BLOQUE FOTÓGRAFO 2 -->
+    <section class="bloque-galeria">
+
+        <div class="credito">
+
+            <h2>
+                Fotografías por "@marianamlam"
+            </h2>
+
+            <a href="https://www.instagram.com/marianamlam/" target="_blank">
+                Ver Instagram →
+            </a>
+
+        </div>
+
+        <div class="grid-galeria">
+
+            <img src="../images/obrateatro12.jpg" alt="">
+            <img src="../images/obrateatro13.jpg" alt="">
+            <img src="../images/obrateatro16.jpg" alt="">
+            <img src="../images/obrateatro19.jpg" alt="">
+            <img src="../images/obrateatro20.JPG" alt="">
+
+        </div>
+
+    </section>
+
+    <!-- BLOQUE FOTÓGRAFO 3 -->
+    <section class="bloque-galeria">
+
+        <div class="credito">
+
+            <h2>
+                Fotografías por "@cuartaparedmx"
+            </h2>
+
+            <a href="https://www.instagram.com/cuartaparedmx?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank">
+                Ver Instagram →
+            </a>
+
+        </div>
+
+        <div class="grid-galeria">
+
+            <img src="../images/obrateatro22.jpg" alt="">
+            <img src="../images/obrateatro22.jpg" alt="">
+            <img src="../images/obrateatro23.jpg" alt="">
+            <img src="../images/obrateatro24.jpg" alt="">
+            <img src="../images/obrateatro26.jpg" alt="">
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>
+            © 2026 Proyecto Editorial
+        </p>
+
+    </footer>
+
+    <!-- MODAL DESCARGA PDF -->
+
+<div class="modal-pdf" id="modalPDF">
+
+    <div class="contenido-modal">
+
+        <h2>
+            Descargar libro
+        </h2>
+
+        <p>
+            ¿Deseas descargar el libro completo en formato PDF?
+        </p>
+
+        <div class="botones-modal">
+
+            <button id="cerrarModal">
+                Cancelar
+            </button>
+
+            <a href="pdf/libro.pdf" download class="descargar-btn">
+                Descargar
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- SCRIPT -->
+
+<script>
+
+    const modal = document.getElementById("modalPDF");
+
+    const abrir = document.getElementById("abrirModal");
+
+    const cerrar = document.getElementById("cerrarModal");
+
+    abrir.addEventListener("click", () => {
+
+        modal.classList.add("mostrar");
+
+    });
+
+    cerrar.addEventListener("click", () => {
+
+        modal.classList.remove("mostrar");
+
+    });
+
+    window.addEventListener("click", (e) => {
+
+        if(e.target === modal){
+
+            modal.classList.remove("mostrar");
+
+        }
+
+    });
+
+</script>
+
+</body>
+</html>
